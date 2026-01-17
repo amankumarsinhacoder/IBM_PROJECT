@@ -1,0 +1,131 @@
+:root {
+            --accent: #059669;
+            --dark: #111827;
+            --gray: #6b7280;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background: #f8fafc;
+            color: var(--dark);
+        }
+
+        .navbar {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5e7eb;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: 800; font-size: 1.4rem; color: var(--dark); }
+        .logo span { color: var(--accent); }
+
+        .city-bar {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            border-bottom: 1px solid #e5e7eb;
+            scrollbar-width: none;
+        }
+
+        .city-chip {
+            padding: 0.6rem 1.2rem;
+            background: #f3f4f6;
+            border-radius: 50px;
+            cursor: pointer;
+            white-space: nowrap;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .city-chip.active {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .filter-section {
+            padding: 2rem 5%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .search-box {
+            flex-grow: 1;
+            min-width: 300px;
+            position: relative;
+        }
+
+        #searchInput {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            border-radius: 12px;
+            border: 1px solid #d1d5db;
+            outline: none;
+            font-size: 1rem;
+        }
+
+        .container { padding: 0 5% 4rem; }
+        
+        .listings {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .apt-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+            transition: 0.3s;
+        }
+
+        .apt-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .apt-img { width: 100%; height: 220px; object-fit: cover; }
+        .apt-info { padding: 1.5rem; }
+        
+        .apt-price { font-size: 1.5rem; font-weight: 800; color: var(--dark); }
+        .apt-city-tag { color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; }
+
+        .buy-action {
+            width: 100%;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 12px;
+            border: none;
+            background: var(--dark);
+            color: white;
+            font-weight: 700;
+            cursor: pointer;
+            overflow-y: auto;
+        }
+
+        .cart-sidebar {
+            position: fixed; right: -450px; top: 0; width: 400px; height: 100%;
+            background: white; z-index: 2000; padding: 2rem; transition: 0.4s;
+            box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+            display: flex; flex-direction: column;
+        }
+        .cart-sidebar.active { right: 0; }
+        
+        .tax-info {
+            background: #f9fafb;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+        }

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura India | Premium Residences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">TECH<span>INDIA</span></div>
+        <button class="city-chip active" style="background:var(--dark); color:white" onclick="toggleCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+    </nav>
+
+    <div class="city-bar" id="cityBar">
+        <div class="city-chip active" onclick="filterByCity('All')">All Cities</div>
+        <div class="city-chip" onclick="filterByCity('Mumbai')">Mumbai</div>
+        <div class="city-chip" onclick="filterByCity('Bangalore')">Bangalore</div>
+        <div class="city-chip" onclick="filterByCity('Delhi')">Delhi</div>
+        <div class="city-chip" onclick="filterByCity('Noida')">Noida</div>
+        <div class="city-chip" onclick="filterByCity('Kolkata')">Kolkata</div>
+    </div>
+
+    <div class="filter-section">
+        <div class="search-box">
+            <span style="position:absolute; left: 1rem; top: 1rem;">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search by project name or locality...">
+        </div>
+        <select id="priceFilter" style="padding: 1rem; border-radius: 12px; border: 1px solid #d1d5db; margin: 25px;">
+            <option value="200000000">Any Price</option>
+            <option value="150000000">Under ₹15 Cr</option>
+            <option value="50000000">Under ₹5 Cr</option>
+            <option value="15000000">Under ₹1.5 Cr</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <div class="listings" id="grid"></div>
+    </div>
+
+    <div class="cart-sidebar" id="cart">
+        <h2>Shortlisted Properties</h2>
+        <div id="cartItems" style="flex-grow: 1; overflow-y: auto;"></div>
+        
+        <div class="tax-info">
+            <div style="display:flex; justify-content:space-between"><span>Base Price:</span> <span id="baseTotal">₹0</span></div>
+            <div style="display:flex; justify-content:space-between"><span>GST (5%):</span> <span id="gstAmount">₹0</span></div>
+            <div style="display:flex; justify-content:space-between"><span>Reg. & Stamp Duty (6%):</span> <span id="regAmount">₹0</span></div>
+            <hr>
+            <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.1rem; color:var(--accent)">
+                <span>Total On-Road:</span> <span id="finalTotal">₹0</span>
+            </div>
+        </div>
+        
+        <button class="buy-action" style="background:var(--accent)" onclick="alert('Our property dealer will contact you soon...')">Book Site Visit</button>
+        <button class="buy-action" style="background:#f3f4f6; color:var(--dark); margin-top:0.5rem;" onclick="toggleCart()">Close</button>
+    </div>
+
+    <script src="script.js">
+        
+           
+    </script>
+</body>
+</html>
